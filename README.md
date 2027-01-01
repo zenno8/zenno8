@@ -8,6 +8,7 @@ Public, for Claude Code and other coding agents:
 
 <table>
 <tr><th>Skill</th><th>What it does</th></tr>
+<tr><td nowrap width="240"><a href="https://github.com/zenno8/metacognition"><img src="icons/metacognition.svg" width="24" height="24" align="top" alt="">&nbsp;metacognition</a></td><td>Runs coding work through specialist agents, matches review to risk, and notices when a bug comes back and why</td></tr>
 <tr><td nowrap width="240"><a href="https://github.com/zenno8/un-slop-ui"><img src="icons/un-slop-ui.svg" width="24" height="24" align="top" alt="">&nbsp;un&#8209;slop&#8209;ui</a></td><td>Builds and reviews product interfaces that don't look or behave like generic AI output, with a checker</td></tr>
 <tr><td nowrap width="240"><a href="https://github.com/zenno8/pagadito-payments"><img src="icons/pagadito.svg" width="24" height="24" align="top" alt="">&nbsp;pagadito&#8209;payments</a></td><td>Adds Pagadito payments in Central America: checkout, recurring charges, signed webhooks and reconciliation</td></tr>
 <tr><td nowrap width="240"><a href="https://github.com/zenno8/multi-account-detection"><img src="icons/accounts.svg" width="24" height="24" align="top" alt="">&nbsp;multi&#8209;account&#8209;detection</a></td><td>Detects duplicate accounts, so one person can't collect a free trial twice</td></tr>
