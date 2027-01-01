@@ -8,10 +8,10 @@ Public, for Claude Code and other coding agents:
 
 <table>
 <tr><th>Skill</th><th>What it does</th></tr>
-<tr><td nowrap width="240"><a href="https://github.com/bluehat8/un-slop-ui"><img src="icons/un-slop-ui.svg" width="24" height="24" align="top" alt="">&nbsp;un&#8209;slop&#8209;ui</a></td><td>Builds and reviews product interfaces that don't look or behave like generic AI output, with a checker</td></tr>
-<tr><td nowrap width="240"><a href="https://github.com/bluehat8/pagadito-payments"><img src="icons/pagadito.svg" width="24" height="24" align="top" alt="">&nbsp;pagadito&#8209;payments</a></td><td>Adds Pagadito payments in Central America: checkout, recurring charges, signed webhooks and reconciliation</td></tr>
-<tr><td nowrap width="240"><a href="https://github.com/bluehat8/multi-account-detection"><img src="icons/accounts.svg" width="24" height="24" align="top" alt="">&nbsp;multi&#8209;account&#8209;detection</a></td><td>Detects duplicate accounts, so one person can't collect a free trial twice</td></tr>
-<tr><td nowrap width="240"><a href="https://github.com/bluehat8/juegos-blender-unreal"><img src="icons/games.svg" width="24" height="24" align="top" alt="">&nbsp;juegos&#8209;blender&#8209;unreal</a></td><td>Makes walkable first-person games with Blender and Unreal Engine (in Spanish)</td></tr>
+<tr><td nowrap width="240"><a href="https://github.com/zenno8/un-slop-ui"><img src="icons/un-slop-ui.svg" width="24" height="24" align="top" alt="">&nbsp;un&#8209;slop&#8209;ui</a></td><td>Builds and reviews product interfaces that don't look or behave like generic AI output, with a checker</td></tr>
+<tr><td nowrap width="240"><a href="https://github.com/zenno8/pagadito-payments"><img src="icons/pagadito.svg" width="24" height="24" align="top" alt="">&nbsp;pagadito&#8209;payments</a></td><td>Adds Pagadito payments in Central America: checkout, recurring charges, signed webhooks and reconciliation</td></tr>
+<tr><td nowrap width="240"><a href="https://github.com/zenno8/multi-account-detection"><img src="icons/accounts.svg" width="24" height="24" align="top" alt="">&nbsp;multi&#8209;account&#8209;detection</a></td><td>Detects duplicate accounts, so one person can't collect a free trial twice</td></tr>
+<tr><td nowrap width="240"><a href="https://github.com/zenno8/juegos-blender-unreal"><img src="icons/games.svg" width="24" height="24" align="top" alt="">&nbsp;juegos&#8209;blender&#8209;unreal</a></td><td>Makes walkable first-person games with Blender and Unreal Engine (in Spanish)</td></tr>
 </table>
 
 ## What I'm working on
@@ -26,9 +26,9 @@ Most of this code is private because it belongs to products and clients.
 ## Web3
 
 - <picture><img src="icons/sueltalo.svg" width="24" height="24" align="top" alt=""></picture> **Sueltalo**: a non-custodial Solana wallet for payments and remittances in Latin America. I'm a partner and the lead developer: mobile app (React Native), API (NestJS), back office, and a **Rust** core that encrypts and unlocks the keys on the phone.
-- <a href="https://github.com/bluehat8/neoark-contracts"><img src="icons/neoark.svg" width="24" height="24" align="top" alt=""> <b>NeoArk contracts</b></a>: five Solidity contracts for a tokenized fund on Rootstock, with transfer locks, conversion, vesting and agreements signed with EIP-712.
-- <a href="https://github.com/bluehat8/sowama-rewards-chain"><img src="icons/sowama.svg" width="24" height="24" align="top" alt=""> <b>Sowama Rewards</b></a>: an app and a Solidity contract on Celo that reward people with tokens for recycling.
-- <a href="https://github.com/bluehat8/Creduchain-app"><img src="icons/creduchain.svg" width="24" height="24" align="top" alt=""> <b>Creduchain</b></a>: a team project to issue and verify credentials on-chain. I wrote the smart contract.
+- <a href="https://github.com/zenno8/neoark-contracts"><img src="icons/neoark.svg" width="24" height="24" align="top" alt=""> <b>NeoArk contracts</b></a>: five Solidity contracts for a tokenized fund on Rootstock, with transfer locks, conversion, vesting and agreements signed with EIP-712.
+- <a href="https://github.com/zenno8/sowama-rewards-chain"><img src="icons/sowama.svg" width="24" height="24" align="top" alt=""> <b>Sowama Rewards</b></a>: an app and a Solidity contract on Celo that reward people with tokens for recycling.
+- <a href="https://github.com/zenno8/Creduchain-app"><img src="icons/creduchain.svg" width="24" height="24" align="top" alt=""> <b>Creduchain</b></a>: a team project to issue and verify credentials on-chain. I wrote the smart contract.
 
 ## Tools
 
