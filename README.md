@@ -1,51 +1,48 @@
-# 👋 Hello, I'm BlueHat Dev
+# Hi, I'm Agustín Amaya (Zeno) 👋
 
-I'm a passionate **Web3 Developer**, working on decentralized applications (dApps), blockchain technologies, and smart contracts. My journey includes Solidity, Scaffold-ETH2, Web3.js, Web3.py, and much more. I'm also a **Dot Net** and **Python** developer, blending the world of traditional and blockchain development to create innovative solutions.
+I'm a systems engineer from Managua, Nicaragua. I build AI agents, MCP servers and the products around them, mostly for
+small businesses in Latin America. I run [Zeno Labs](https://zenolab.xyz).
 
-## 📞 Contact
+## Agent Skills
 
-- **Email**: [agustin.amaya.g21@gmail.com](mailto:agustin.amaya.g21@gmail.com)
-<div style="display: flex; flex-direction: row;">
-  <a href="https://www.linkedin.com/in/agust%C3%ADn-amaya-b3b110244/">
-    <img src="https://api.iconify.design/uiw/linkedin.svg?color=%2300aae4&width=35&height=35"/>
-  </a>  
-</div>
+Public, for Claude Code and other coding agents:
 
-## 👨‍💻 Profile
+| Skill | What it does |
+|---|---|
+| [un-slop-ui](https://github.com/bluehat8/un-slop-ui) | Builds and reviews product interfaces that don't look or behave like generic AI output, with a checker |
+| [pagadito-payments](https://github.com/bluehat8/pagadito-payments) | Adds Pagadito payments in Central America: checkout, recurring charges, signed webhooks and reconciliation |
+| [multi-account-detection](https://github.com/bluehat8/multi-account-detection) | Detects duplicate accounts, so one person can't collect a free trial twice |
+| [juegos-blender-unreal](https://github.com/bluehat8/juegos-blender-unreal) | Makes walkable first-person games with Blender and Unreal Engine (in Spanish) |
 
-- **Web3 Developer** with expertise in **Solidity**, **Smart Contracts**, and **dApp** development.
-- Proficient in backend technologies such as **.NET** and **Python**.
-- Experience with blockchain integration using **Web3.js** and **Web3.py**.
-- Experienced in building **DeFi** solutions and working with Ethereum, **Scroll** networks, and **Scaffold-ETH2**.
+## What I'm working on
 
-## 🔧 Tech Stack
+- **[Credipath](https://www.getcredipath.com)**: loan management software for lenders. It started with one lender and now has registered companies in 9
+  countries. Its read-only MCP server lets Claude and ChatGPT answer questions about each company's own portfolio.
+- **[Prometheus](https://prometheus.devonagency.com/)**: point of sale and inventory for shops in Nicaragua, with an
+  assistant that helps import products.
+- **Sueltalo**: a non-custodial wallet, where I'm a partner and developer.
+- **[LT7 Online](https://lt7online.com/)**: an interactive 3D house for a door and window store in Los Angeles, built
+  with Three.js and Blender.
+- **AI for dental clinics**: an agent that books and reschedules appointments within each user's permissions, and search
+  over clinical records.
 
-### Backend
-- **C# (.NET)**
-- **Python**
+Most of this code is private because it belongs to products and clients.
 
-### Blockchain & Web3
-- **Solidity**: Writing secure and efficient smart contracts.
-- **Web3.js**: Interfacing with Ethereum and other blockchains using JavaScript.
-- **Web3.py**: Python library for interacting with Ethereum, perfect for backend services in dApps.
-- **Scaffold-ETH2**: Building dApps quickly and securely using this Ethereum development toolkit.
+## Tools
 
-### Database & Other
-- **MySQL**
-- **PostgreSQL**
-- **SQL SERVER**
+- **AI:** Claude API, Claude Code, MCP, RAG, tool calling, pgvector, OpenAI, Gemini
+- **Backend:** TypeScript, Node.js, NestJS, C# (.NET), Python, PostgreSQL, SQL Server
+- **Frontend and mobile:** React, Next.js, Svelte, React Native, Three.js
+- **Infrastructure:** Docker, AWS
 
-### Frontend
-- **React**
-- **Svelte**
+## Before AI
 
-## 🌱 Currently learning
+I worked on Web3: [NeoArk's asset tokenization contracts](https://github.com/bluehat8/neoark-contracts) in Solidity and
+[Creduchain](https://github.com/bluehat8/Creduchain-app), a team project for verifying credentials.
 
-- **Web3 development frameworks**: Exploring new tools in the blockchain space, such as **Hardhat** and **Truffle**.
-- **Decentralized Finance (DeFi)**: Developing protocols for decentralized lending, staking, and yield farming.
+## Say hi
 
----
+[zenolab.xyz](https://zenolab.xyz) · [LinkedIn](https://www.linkedin.com/in/agust%C3%ADn-amaya-b3b110244/) ·
+[agustin.amaya.g21@gmail.com](mailto:agustin.amaya.g21@gmail.com)
 
-<!--- bluehat8/bluehat8 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<sub>Fun fact: I'm one of the [50 most active GitHub users in Nicaragua](https://committers.top/nicaragua_private).</sub>
